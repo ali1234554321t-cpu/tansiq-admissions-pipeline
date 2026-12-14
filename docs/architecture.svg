@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760">
+<defs>
+<marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+<marker id="ao" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+</defs>
+<rect x="0" y="0" width="1600" height="760" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="100" y="46" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0f172a" text-anchor="start">Tansiq: university admissions pipeline on Databricks</text>
+<text x="100" y="70" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#64748b" text-anchor="start">Simulated student applications go from daily files to a verified allocation and a star schema, orchestrated by one Job.</text>
+<rect x="100" y="130" width="215" height="200" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/>
+<text x="207.5" y="164" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">DAILY FILES</text>
+<text x="207.5" y="196" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">CSV in a Volume</text>
+<text x="207.5" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">students | preferences</text>
+<text x="207.5" y="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">colleges</text>
+<text x="207.5" y="268" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">5 daily drops, with</text>
+<text x="207.5" y="292" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">deliberate dirty data</text>
+<rect x="337" y="130" width="215" height="200" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="2.5"/>
+<text x="444.5" y="164" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">BRONZE</text>
+<text x="444.5" y="196" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">Auto Loader</text>
+<text x="444.5" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">only new files are read</text>
+<text x="444.5" y="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">all columns kept as text</text>
+<text x="444.5" y="268" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">source file + load time</text>
+<rect x="574" y="130" width="215" height="200" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+<text x="681.5" y="164" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">SILVER</text>
+<text x="681.5" y="196" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">latest submission wins</text>
+<text x="681.5" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">typed and validated</text>
+<text x="681.5" y="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">unknown governorate</text>
+<text x="681.5" y="268" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">labelled Unknown</text>
+<text x="681.5" y="292" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">bad rows to quarantine</text>
+<rect x="811" y="130" width="215" height="200" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+<text x="918.5" y="164" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">GOLD: ALLOCATION</text>
+<text x="918.5" y="196" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">rounds of proposals</text>
+<text x="918.5" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">best score keeps the seat</text>
+<text x="918.5" y="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">stops when nobody is</text>
+<text x="918.5" y="268" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">rejected (16 rounds)</text>
+<text x="918.5" y="292" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">checked vs a reference</text>
+<rect x="1048" y="130" width="215" height="200" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+<text x="1155.5" y="164" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">GOLD: STAR SCHEMA</text>
+<text x="1155.5" y="196" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">fact_admission</text>
+<text x="1155.5" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">dim_student</text>
+<text x="1155.5" y="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">dim_college</text>
+<text x="1155.5" y="268" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">dim_governorate</text>
+<text x="1155.5" y="292" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">college_cutoffs</text>
+<rect x="1285" y="130" width="215" height="200" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,5"/>
+<text x="1392.5" y="164" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#15803d" text-anchor="middle">DASHBOARD</text>
+<text x="1392.5" y="196" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">Databricks dashboard</text>
+<text x="1392.5" y="220" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">or Power BI</text>
+<text x="1392.5" y="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">cutoffs, fill rate,</text>
+<text x="1392.5" y="268" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">admitted by area,</text>
+<text x="1392.5" y="292" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">choice number reached</text>
+<path d="M315,230.0 H333" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M552,230.0 H570" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<path d="M789,230.0 H807" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<path d="M1026,230.0 H1044" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ao)"/>
+<path d="M1263,230.0 H1281" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="574" y="400" width="215" height="100" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,5"/>
+<text x="681.5" y="434" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#b91c1c" text-anchor="middle">QUARANTINE</text>
+<text x="681.5" y="466" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">rows rejected with</text>
+<text x="681.5" y="490" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">the reason kept</text>
+<path d="M681.5,330 V396" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="1048" y="400" width="215" height="100" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="1155.5" y="434" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#6d28d9" text-anchor="middle">6 QUALITY CHECKS</text>
+<text x="1155.5" y="466" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">fail loudly before</text>
+<text x="1155.5" y="490" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="middle">anything is published</text>
+<path d="M1155.5,330 V396" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="337" y="560" width="926" height="64" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.5"/>
+<text x="800.0" y="588" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1d4ed8" text-anchor="middle">DATABRICKS JOB  tansiq-daily-refresh</text>
+<text x="800.0" y="611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" fill="#475569" text-anchor="middle">bronze_ingest  >  silver_clean  >  allocation_gold  >  star_schema  (each task waits for the one before)</text>
+<rect x="100" y="660" width="1440" height="50" rx="12" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+<text x="820" y="691" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#6d28d9" text-anchor="middle">UNITY CATALOG  |  schemas: tansiq_bronze, tansiq_silver, tansiq_gold  |  all data is simulated</text>
+</svg>
